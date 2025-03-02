@@ -1,0 +1,38 @@
+# CSA (ZigBee Alliance) Spec
+
+- [05-3474-23-csg-zigbee-specification-compressed.pdf](https://github.com/user-attachments/files/19044880/05-3474-23-csg-zigbee-specification-compressed.pdf)
+- [05-3474-22-0csg-zigbee-specification-1.pdf](https://github.com/user-attachments/files/19044879/05-3474-22-0csg-zigbee-specification-1.pdf)
+- [07-5123-08-Zigbee-Cluster-Library.pdf](https://github.com/user-attachments/files/19044883/07-5123-08-Zigbee-Cluster-Library.pdf)
+- [2_08006r03ZB_CSG-ZigBee-Layer-PICS-and-Stack-Profiles.pdf](https://github.com/user-attachments/files/19044884/2_08006r03ZB_CSG-ZigBee-Layer-PICS-and-Stack-Profiles.pdf)
+- [zigbee-payload-calculator.xlsx](https://github.com/user-attachments/files/19044899/zigbee-payload-calculator.xlsx)
+
+## Green Power
+
+- [09-5499-26-batt-zigbee-green-power-specification.pdf](https://github.com/user-attachments/files/19044887/09-5499-26-batt-zigbee-green-power-specification.pdf)
+- [14-0563-18-batt-Green-Power-Basic-specification-v1.1.1.pdf](https://github.com/user-attachments/files/19044888/14-0563-18-batt-Green-Power-Basic-specification-v1.1.1.pdf)
+
+## Security
+
+- [fips-198a.pdf](https://github.com/user-attachments/files/19044893/fips-198a.pdf)
+- [zigbee-dhs.pdf](https://github.com/user-attachments/files/19044896/zigbee-dhs.pdf)
+
+
+# Texas Instruments zStack
+
+- [Z-Stack Monitor and Test API.pdf](https://github.com/user-attachments/files/19044876/Z-Stack.Monitor.and.Test.API.pdf)
+
+# Silicon Labs EmberZNet
+
+- https://www.silabs.com/developer-tools/zigbee-emberznet?tab=documentation
+
+# Dresden Elektronik deCONZ
+
+- [deCONZ-Serial-Protocol_en_1.22.pdf](https://github.com/user-attachments/files/19044907/deCONZ-Serial-Protocol_en_1.22.pdf)
+
+# ZiGate
+
+- https://zigate.fr/documentation/protocole-de-la-zigate/
+
+# Tuya
+
+- [Zigbee Connection Standard_Tuya Smart_Documentation.pdf](https://github.com/user-attachments/files/19044875/Zigbee.Connection.Standard_Tuya.Smart_Documentation.pdf)
