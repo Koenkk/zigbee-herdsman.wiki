@@ -11,7 +11,9 @@
 - [09-5499-26-batt-zigbee-green-power-specification.pdf](https://github.com/user-attachments/files/19044887/09-5499-26-batt-zigbee-green-power-specification.pdf)
 - [14-0563-18-batt-Green-Power-Basic-specification-v1.1.1.pdf](https://github.com/user-attachments/files/19044888/14-0563-18-batt-Green-Power-Basic-specification-v1.1.1.pdf)
 - [PTM_215ZE_User_Manual.pdf](https://github.com/user-attachments/files/19291067/PTM_215ZE_User_Manual.pdf)
+- [PTM-216Z-User-Manual-2.pdf](https://github.com/user-attachments/files/19302514/PTM-216Z-User-Manual-2.pdf)
 - [PTM216z - DeviceID.pdf](https://github.com/user-attachments/files/19291098/PTM216z.-.DeviceID.pdf)
+
 
 ## Security
 
