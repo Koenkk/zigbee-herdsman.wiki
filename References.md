@@ -1,5 +1,6 @@
 # CSA (ZigBee Alliance) Spec
 
+- [13-0402-13-00zi-Base-Device-Behavior-Specification-2-1.pdf](https://github.com/user-attachments/files/19376646/13-0402-13-00zi-Base-Device-Behavior-Specification-2-1.pdf)
 - [05-3474-23-csg-zigbee-specification-compressed.pdf](https://github.com/user-attachments/files/19044880/05-3474-23-csg-zigbee-specification-compressed.pdf)
 - [05-3474-22-0csg-zigbee-specification-1.pdf](https://github.com/user-attachments/files/19044879/05-3474-22-0csg-zigbee-specification-1.pdf)
 - [07-5123-08-Zigbee-Cluster-Library.pdf](https://github.com/user-attachments/files/19044883/07-5123-08-Zigbee-Cluster-Library.pdf)
