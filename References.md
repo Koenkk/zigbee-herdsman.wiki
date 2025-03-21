@@ -1,6 +1,8 @@
 # CSA (ZigBee Alliance) Spec
 
+- [16-02828-012-PRO-BDB-v3.0.1-Specification.pdf](https://github.com/user-attachments/files/19380887/16-02828-012-PRO-BDB-v3.0.1-Specification.pdf)
 - [13-0402-13-00zi-Base-Device-Behavior-Specification-2-1.pdf](https://github.com/user-attachments/files/19376646/13-0402-13-00zi-Base-Device-Behavior-Specification-2-1.pdf)
+- [05-3474-23-csg-zigbee-specificationR23.1.pdf](https://github.com/user-attachments/files/19380875/05-3474-23-csg-zigbee-specificationR23.1.pdf)
 - [05-3474-23-csg-zigbee-specification-compressed.pdf](https://github.com/user-attachments/files/19044880/05-3474-23-csg-zigbee-specification-compressed.pdf)
 - [05-3474-22-0csg-zigbee-specification-1.pdf](https://github.com/user-attachments/files/19044879/05-3474-22-0csg-zigbee-specification-1.pdf)
 - [07-5123-08-Zigbee-Cluster-Library.pdf](https://github.com/user-attachments/files/19044883/07-5123-08-Zigbee-Cluster-Library.pdf)
@@ -9,8 +11,9 @@
 
 ## Green Power
 
-- [09-5499-26-batt-zigbee-green-power-specification.pdf](https://github.com/user-attachments/files/19044887/09-5499-26-batt-zigbee-green-power-specification.pdf)
+- [14-0563-19_Green-Power-Basic_specification_v1.1.2.pdf](https://github.com/user-attachments/files/19380882/14-0563-19_Green-Power-Basic_specification_v1.1.2.pdf)
 - [14-0563-18-batt-Green-Power-Basic-specification-v1.1.1.pdf](https://github.com/user-attachments/files/19044888/14-0563-18-batt-Green-Power-Basic-specification-v1.1.1.pdf)
+- [09-5499-26-batt-zigbee-green-power-specification-v1.0a.pdf](https://github.com/user-attachments/files/19044887/09-5499-26-batt-zigbee-green-power-specification.pdf)
 - [PTM_215ZE_User_Manual.pdf](https://github.com/user-attachments/files/19291067/PTM_215ZE_User_Manual.pdf)
 - [PTM-216Z-User-Manual-2.pdf](https://github.com/user-attachments/files/19302514/PTM-216Z-User-Manual-2.pdf)
 - [PTM216z - DeviceID.pdf](https://github.com/user-attachments/files/19291098/PTM216z.-.DeviceID.pdf)
