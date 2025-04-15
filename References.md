@@ -27,7 +27,9 @@
 
 # Texas Instruments zStack
 
-- [Z-Stack Monitor and Test API.pdf](https://github.com/user-attachments/files/19044876/Z-Stack.Monitor.and.Test.API.pdf)
+- https://software-dl.ti.com/simplelink/esd/simplelink_cc13xx_cc26xx_sdk/8.30.01.01/exports/docs/zigbee/html/zigbee/znp_interface.html
+- [Z-Stack Monitor and Test API R1.19-2020.pdf](https://github.com/user-attachments/files/19759878/Z-Stack.Monitor.and.Test.API.pdf)
+- [Z-Stack Monitor and Test API R1.15-2017.pdf](https://github.com/user-attachments/files/19044876/Z-Stack.Monitor.and.Test.API.pdf)
 
 # Silicon Labs EmberZNet
 
