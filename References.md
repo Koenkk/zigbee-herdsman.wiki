@@ -10,6 +10,7 @@
 - [zigbee-payload-calculator.xlsx](https://github.com/user-attachments/files/19044899/zigbee-payload-calculator.xlsx)
 
 ## Zigbee 4.0
+- [docs-06-3474-23-csg-zigbee-specificationR23.2_clean.pdf](https://github.com/user-attachments/files/24266010/docs-06-3474-23-csg-zigbee-specificationR23.2_clean.pdf)
 - [20-27688-041-zigbee_direct_spec_v1.1.pdf](https://github.com/user-attachments/files/24265978/20-27688-041-zigbee_direct_spec_v1.1.pdf)
 - [22-65816-030-PRO-BDB-v3.1-Specification.pdf](https://github.com/user-attachments/files/24265979/22-65816-030-PRO-BDB-v3.1-Specification.pdf)
 - [23-02016-002-Device-Type-Library.pdf](https://github.com/user-attachments/files/24265980/23-02016-002-Device-Type-Library.pdf)
